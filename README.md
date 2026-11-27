@@ -43,6 +43,10 @@ The project demonstrates the integration of embedded C programming, microcontrol
 | AT Commands | ESP-01 configuration and control |
 | ThingSpeak | IoT cloud data visualization |
 
+**Block Diagram**
+
+![image alt](https://github.com/npmrstark/An-IoT-Based-Real-Time-Environment-Monitoring-system-Using-Thingspeak-Cloud/blob/b7cd857599289afc7bdc59c0e069af5f5620b0dc/Screenshot%202026-11-27%20235918.png)
+
 **System Architecture**
 The system follows the data acquisition, processing and wireless transmission approach.
 1. The LM35 measures the surrounding temperature.
